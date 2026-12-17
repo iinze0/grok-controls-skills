@@ -1,2 +1,7 @@
-# grok-controls-skills
-Collection of Grok skills for system controls (Linux, Android, iOS, VS Code, Git, Docker, network, audio, etc.) — parallel to windows-controls.
+# Grok Controls Skills
+
+Collection of Grok skills for system and app controls.
+
+Each subdirectory is a complete skill (SKILL.md + evals).
+
+Created 2026-12-17.
